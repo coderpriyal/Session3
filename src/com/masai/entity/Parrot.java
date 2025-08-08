@@ -1,4 +1,6 @@
-public class Parrot extends Bird{
+package com.masai.entity;
+
+public class Parrot extends Bird implements Flyable{
     public Parrot(){}
     public Parrot(String name)
     {
@@ -6,12 +8,12 @@ public class Parrot extends Bird{
     }
 
     @Override
-    void Makenoise() {
+    public void Makenoise() {
         super.Makenoise();
     }
 
     @Override
     public void fly() {
-        System.out.println(getName() + "is flying");
+        System.out.println(getName() + " is flying");
     }
 }

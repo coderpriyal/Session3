@@ -1,3 +1,4 @@
+package com.masai.entity;
 
 public class Dog extends Animal {
     public Dog(){}
@@ -6,7 +7,7 @@ public class Dog extends Animal {
         super(name);
     }
     @Override
-     void Makenoise()
+    public void Makenoise()
     {
         System.out.println(getName() + " is making noise");
     }

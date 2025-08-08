@@ -1,3 +1,5 @@
+package com.masai.entity;
+
 public abstract class Animal {
     private String name;
 
@@ -21,13 +23,14 @@ public abstract class Animal {
     }
 
     // Abstract method to be implemented by subclasses
-    abstract void Makenoise();
+    public abstract void Makenoise();
 
     void sleep() {
         System.out.println("My " + name + " is sleeping..");
     }
 
-    void play() {
+    public void play() {
         System.out.println("My " + name + " is playing..");
     }
+
 }

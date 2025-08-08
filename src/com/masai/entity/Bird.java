@@ -1,16 +1,18 @@
-public abstract class Bird extends Animal{
+package com.masai.entity;
+
+public abstract class Bird extends Animal {
     public Bird(){}
     public Bird(String name)
     {
         super(name);
     }
     @Override
-    void Makenoise()
+    public void Makenoise()
     {
         System.out.println(getName() + " is making noise");
     }
     @Override
-    void eat()
+    public void eat()
     {
         System.out.println(getName() + " is eating");
     }

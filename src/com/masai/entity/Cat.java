@@ -1,4 +1,6 @@
-public class Cat extends Animal{
+package com.masai.entity;
+
+public class Cat extends Animal {
 
     public Cat(){
         super();
@@ -9,7 +11,7 @@ public class Cat extends Animal{
     }
 
     @Override
-    void Makenoise() {
+    public void Makenoise() {
 
     }
 
